@@ -1,6 +1,6 @@
 {
- "versione": 6,
- "aggiornato": "2026-11-09",
+ "versione": 7,
+ "aggiornato": "2026-11-16",
  "nota": "Dosi per una persona, controllate sulla tabella FODMAP. Ricette senza glutine e senza lattosio se usi prodotti certificati.",
  "ricette": [
   {
@@ -3130,6 +3130,191 @@
    "fonte": "IA",
    "settimana": "2026-W46",
    "creata": "2026-11-09",
+   "modello": "gemini-3.6-flash"
+  },
+  {
+   "id": "ia-2026-w47-1",
+   "titolo": "Crespella croccante al grano saraceno con kiwi verde e semi di zucca",
+   "portata": "Colazione",
+   "tempo": 15,
+   "ingredienti": [
+    {
+     "nome": "Farina di grano saraceno",
+     "q": 40,
+     "u": "g",
+     "voce": "Farina, grano saraceno"
+    },
+    {
+     "nome": "Uovo fresco",
+     "q": 1,
+     "u": "q.b.",
+     "nota": "1 uovo medio"
+    },
+    {
+     "nome": "Bevanda d'avena senza glutine",
+     "q": 60,
+     "u": "ml",
+     "voce": "Latte di avena"
+    },
+    {
+     "nome": "Kiwi verde fresco",
+     "q": 100,
+     "u": "g",
+     "voce": "Kiwi, verdi, sbucciati, al naturale",
+     "nota": "sbucciato e affettato"
+    },
+    {
+     "nome": "Semi di zucca decorticati",
+     "q": 15,
+     "u": "g",
+     "voce": "Semi, zucca, decorticati, essiccati",
+     "nota": "tostati leggermente"
+    },
+    {
+     "nome": "Olio di cocco",
+     "q": 5,
+     "u": "ml",
+     "voce": "Olio, di cocco",
+     "nota": "per ungere la padella"
+    }
+   ],
+   "passi": [
+    "Sbattete l'uovo con la farina di grano saraceno e la bevanda d'avena fino a ottenere una pastella liscia.",
+    "Scaldate l'olio di cocco in una padella antiaderente e versate il composto formando una crespella sottile.",
+    "Cuocete per 2-3 minuti per lato fino a doratura.",
+    "Servite la crespella calda guarnendola con le fette di kiwi verde fresco e i semi di zucca tostati."
+   ],
+   "nota": "I kiwi verdi apportano una buona dose di vitamina C e fibre idrosolubili perfette per l'inizio della giornata.",
+   "stagioni": [
+    "autunno"
+   ],
+   "fonte": "IA",
+   "settimana": "2026-W47",
+   "creata": "2026-11-16",
+   "modello": "gemini-3.6-flash"
+  },
+  {
+   "id": "ia-2026-w47-2",
+   "titolo": "Spaghetti di riso con crema di pastinaca, cavolo nero e noci pecan",
+   "portata": "Primo",
+   "tempo": 25,
+   "ingredienti": [
+    {
+     "nome": "Spaghetti di riso",
+     "q": 180,
+     "u": "g",
+     "voce": "Spaghetti, di riso, cotti",
+     "gc": 180,
+     "nota": "corrispondenti a circa 75g da secchi"
+    },
+    {
+     "nome": "Pastinaca",
+     "q": 100,
+     "u": "g",
+     "nota": "sbucciata e tagliata a cubetti"
+    },
+    {
+     "nome": "Cavolo nero fresco",
+     "q": 50,
+     "u": "g",
+     "nota": "privato della costa centrale dura"
+    },
+    {
+     "nome": "Noci pecan",
+     "q": 20,
+     "u": "g",
+     "voce": "Frutta secca, noci pecan, sgusciate, crude",
+     "nota": "tritate al coltello"
+    },
+    {
+     "nome": "Olio d'oliva infuso all'aglio",
+     "q": 10,
+     "u": "ml",
+     "voce": "Olio, d'oliva, infuso all'aglio"
+    },
+    {
+     "nome": "Parmigiano-Reggiano",
+     "q": 15,
+     "u": "g",
+     "voce": "Formaggio, Parmigiano-Reggiano, Italiano",
+     "nota": "grattugiato"
+    },
+    {
+     "nome": "Sale e pepe",
+     "q": 1,
+     "u": "q.b."
+    }
+   ],
+   "passi": [
+    "Lessa la pastinaca in acqua salata fino a quando diventa morbida, poi frullala con un filo d'acqua di cottura e un cucchiaino di olio all'aglio.",
+    "Sbollenta le foglie di cavolo nero per 3 minuti, scolale e ripassale in padella con l'olio infuso all'aglio rimanente.",
+    "Lessa gli spaghetti di riso e scolali al dente.",
+    "Mantechi gli spaghetti con la crema di pastinaca, aggiungi il cavolo nero saltato, le noci pecan tritate e completa con Parmigiano-Reggiano e pepe."
+   ],
+   "nota": "La pastinaca conferisce una dolcezza naturale al piatto senza apportare FODMAP in eccesso.",
+   "stagioni": [
+    "autunno"
+   ],
+   "fonte": "IA",
+   "settimana": "2026-W47",
+   "creata": "2026-11-16",
+   "modello": "gemini-3.6-flash"
+  },
+  {
+   "id": "ia-2026-w47-3",
+   "titolo": "Medaglioni di maiale con crema di sedano rapa e spinaci saltati",
+   "portata": "Secondo",
+   "tempo": 30,
+   "ingredienti": [
+    {
+     "nome": "Filetto di maiale",
+     "q": 150,
+     "u": "g",
+     "nota": "tagliato a medaglioni"
+    },
+    {
+     "nome": "Sedano rapa",
+     "q": 120,
+     "u": "g",
+     "nota": "sbucciato e tagliato a tocchetti"
+    },
+    {
+     "nome": "Spinaci freschi",
+     "q": 80,
+     "u": "g",
+     "nota": "lavati accuratamente"
+    },
+    {
+     "nome": "Olio d'oliva infuso all'aglio",
+     "q": 10,
+     "u": "ml",
+     "voce": "Olio, d'oliva, infuso all'aglio"
+    },
+    {
+     "nome": "Burro chiarificato",
+     "q": 10,
+     "u": "g",
+     "voce": "Burro e ghee"
+    },
+    {
+     "nome": "Noce moscata e sale",
+     "q": 1,
+     "u": "q.b."
+    }
+   ],
+   "passi": [
+    "Cuoci il sedano rapa a vapore fino a renderlo tenero, quindi frullalo con il burro chiarificato, un pizzico di sale e noce moscata fino a ottenere una crema soffice.",
+    "In una padella, salta gli spinaci freschi con 5 ml di olio infuso all'aglio finché non appassiscono leggermente.",
+    "Riscalda i restanti 5 ml di olio all'aglio in un'altra padella e rosola i medaglioni di maiale a fuoco medio-alto per circa 3-4 minuti per lato, salandoli a fine cottura.",
+    "Impiatta disponendo la crema di sedano rapa sul fondo, adagia i medaglioni e accompagna con gli spinaci."
+   ],
+   "nota": "Il sedano rapa è un'eccellente alternativa low FODMAP alle tradizionali puree e si sposa perfettamente con la carne di maiale.",
+   "stagioni": [
+    "autunno"
+   ],
+   "fonte": "IA",
+   "settimana": "2026-W47",
+   "creata": "2026-11-16",
    "modello": "gemini-3.6-flash"
   }
  ]
