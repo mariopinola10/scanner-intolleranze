@@ -1,6 +1,6 @@
 {
- "versione": 10,
- "aggiornato": "2026-12-07",
+ "versione": 11,
+ "aggiornato": "2026-12-14",
  "nota": "Dosi per una persona, controllate sulla tabella FODMAP. Ricette senza glutine e senza lattosio se usi prodotti certificati.",
  "ricette": [
   {
@@ -3904,6 +3904,219 @@
    "settimana": "2026-W50",
    "creata": "2026-12-07",
    "modello": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "ia-2026-w51-1",
+   "titolo": "Pancake di grano saraceno alle clementine e semi di zucca",
+   "portata": "Colazione",
+   "tempo": 15,
+   "ingredienti": [
+    {
+     "nome": "Farina di grano saraceno",
+     "q": 45,
+     "u": "g",
+     "voce": "Farina, grano saraceno",
+     "nota": "naturalmente senza glutine"
+    },
+    {
+     "nome": "Bevanda di avena",
+     "q": 60,
+     "u": "ml",
+     "voce": "Latte di avena",
+     "nota": "senza zuccheri aggiunti"
+    },
+    {
+     "nome": "Uovo",
+     "q": 50,
+     "u": "g",
+     "nota": "1 uovo medio"
+    },
+    {
+     "nome": "Clementina",
+     "q": 70,
+     "u": "g",
+     "voce": "Mandarino e clementina",
+     "nota": "sbucciata e divisa a spicchi"
+    },
+    {
+     "nome": "Semi di zucca decorticati",
+     "q": 15,
+     "u": "g",
+     "voce": "Semi, zucca, decorticati, essiccati"
+    },
+    {
+     "nome": "Olio d'oliva",
+     "q": 5,
+     "u": "ml",
+     "nota": "per ungere la padella"
+    },
+    {
+     "nome": "Cannella in polvere",
+     "q": 1,
+     "u": "g",
+     "nota": "un pizzico"
+    }
+   ],
+   "passi": [
+    "In una ciotola sbatti l'uovo con la bevanda di avena e la cannella.",
+    "Aggiungi la farina di grano saraceno mescolando con una frusta fino a ottenere una pastella liscia.",
+    "Ungi una padella antiaderente con l'olio d'oliva e scaldala a fuoco medio.",
+    "Versa la pastella formando due o tre piccoli pancake e cuoci per circa 2 minuti per lato.",
+    "Tosta i semi di zucca a secco in un padellino per 1 minuto.",
+    "Impiatta i pancake caldi guarnendo con gli spicchi di clementina fresca e i semi di zucca tostati."
+   ],
+   "nota": "La clementina apporta dolcezza naturale e vitamina C senza bisogno di zuccheri aggiunti o miele.",
+   "stagioni": [
+    "inverno"
+   ],
+   "fonte": "IA",
+   "settimana": "2026-W51",
+   "creata": "2026-12-14",
+   "modello": "gemini-3.8-flash"
+  },
+  {
+   "id": "ia-2026-w51-2",
+   "titolo": "Riso basmati allo zafferano con bietole e Parmigiano-Reggiano",
+   "portata": "Primo",
+   "tempo": 20,
+   "ingredienti": [
+    {
+     "nome": "Riso basmati",
+     "q": 70,
+     "u": "g",
+     "voce": "Riso, basmati, cotto",
+     "gc": 180,
+     "nota": "peso da crudo 70 g"
+    },
+    {
+     "nome": "Bietole da foglia fresche",
+     "q": 75,
+     "u": "g",
+     "nota": "lavate e tagliate a listarelle"
+    },
+    {
+     "nome": "Parte verde del porro",
+     "q": 20,
+     "u": "g",
+     "nota": "tagliata a rondelle sottili"
+    },
+    {
+     "nome": "Olio aromatizzato all'aglio",
+     "q": 10,
+     "u": "ml",
+     "voce": "Olio aromatizzato all'aglio"
+    },
+    {
+     "nome": "Parmigiano-Reggiano grattugiato",
+     "q": 20,
+     "u": "g",
+     "voce": "Formaggio, Parmigiano-Reggiano, Italiano",
+     "nota": "stagionato oltre 24 mesi, senza lattosio"
+    },
+    {
+     "nome": "Zafferano in polvere",
+     "q": 0.1,
+     "u": "g",
+     "nota": "mezza bustina sciolta in poca acqua calda"
+    },
+    {
+     "nome": "Sale fino",
+     "q": 1,
+     "u": "g"
+    },
+    {
+     "nome": "Pepe nero",
+     "q": 1,
+     "u": "g"
+    }
+   ],
+   "passi": [
+    "Lessa il riso basmati in abbondante acqua salata per circa 10-12 minuti, scolandolo al dente.",
+    "In una padella scalda l'olio aromatizzato all'aglio e fai appassire la parte verde del porro a fiamma dolce.",
+    "Unisci le bietole a listarelle con due cucchiai d'acqua e cuoci per 5 minuti finché tenere.",
+    "Aggiungi lo zafferano sciolto in poca acqua calda alle verdure.",
+    "Versa il riso scolato nella padella e salta a fuoco vivo per 1 minuto amalgamando i sapori.",
+    "Spegni il fuoco, manteca con il Parmigiano-Reggiano, regola di pepe nero e servi subito."
+   ],
+   "nota": "Usa esclusivamente la parte verde brillante del porro per evitare i fruttani presenti nel bulbo bianco.",
+   "stagioni": [
+    "inverno"
+   ],
+   "fonte": "IA",
+   "settimana": "2026-W51",
+   "creata": "2026-12-14",
+   "modello": "gemini-3.8-flash"
+  },
+  {
+   "id": "ia-2026-w51-3",
+   "titolo": "Filetto di maiale arrosto con zucca, cavolo nero e noci",
+   "portata": "Secondo",
+   "tempo": 25,
+   "ingredienti": [
+    {
+     "nome": "Filetto di maiale",
+     "q": 150,
+     "u": "g",
+     "nota": "tagliato a medaglioni spessi 2 cm"
+    },
+    {
+     "nome": "Zucca Delica",
+     "q": 60,
+     "u": "g",
+     "nota": "mondata e tagliata a cubetti piccoli"
+    },
+    {
+     "nome": "Cavolo nero",
+     "q": 50,
+     "u": "g",
+     "nota": "privato della costa dura centrale e spezzettato"
+    },
+    {
+     "nome": "Gherigli di noci",
+     "q": 15,
+     "u": "g",
+     "voce": "Noci",
+     "nota": "spezzettati"
+    },
+    {
+     "nome": "Olio aromatizzato all'aglio",
+     "q": 10,
+     "u": "ml",
+     "voce": "Olio aromatizzato all'aglio"
+    },
+    {
+     "nome": "Rosmarino fresco",
+     "q": 2,
+     "u": "g",
+     "nota": "tritato finemente"
+    },
+    {
+     "nome": "Sale fino",
+     "q": 1,
+     "u": "g"
+    },
+    {
+     "nome": "Pepe nero",
+     "q": 1,
+     "u": "g"
+    }
+   ],
+   "passi": [
+    "In una padella capiente scalda metà dell'olio aromatizzato all'aglio con il rosmarino.",
+    "Aggiungi i cubetti di zucca e falli dorare coperti per 7-8 minuti finché morbidi ma sodi.",
+    "Unisci le foglie di cavolo nero e le noci nella padella con la zucca, saltando per 3 minuti finché il cavolo diventa croccante, poi metti da parte al caldo.",
+    "Nella stessa padella ben calda versa il restante olio all'aglio e scotta i medaglioni di maiale 3 minuti per lato.",
+    "Sala e pepa la carne a fine cottura per mantenerla tenera e succosa.",
+    "Impiatta i medaglioni adagiandovi accanto la spadellata di zucca, cavolo nero e noci tostate."
+   ],
+   "nota": "Il taglio della zucca a cubetti piccoli garantisce una cottura rapida e uniforme direttamente in padella.",
+   "stagioni": [
+    "inverno"
+   ],
+   "fonte": "IA",
+   "settimana": "2026-W51",
+   "creata": "2026-12-14",
+   "modello": "gemini-3.8-flash"
   }
  ]
 }
